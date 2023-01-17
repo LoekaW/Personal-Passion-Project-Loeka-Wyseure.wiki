@@ -52,10 +52,17 @@ So with the basis of my idea that I wanted to show the difference between two ca
 
 The story goes as follows: two kittens lose their mother in a storm and get separated. The ginger kitten and the black kitten each find their way to a different door. The ginger kitten gets accepted into the home of a person, the black kitten gets rejected and is left on the street. The ginger kitten gets fed proper food while the black kitten has to hunt poisoned food on the streets. While the black kitten pounces for a rat, the ginger kitten pounces for a ball of yarn and gets loved and petted. The ginger kitten looks out the window and sees the black kitten looking for shelter. It finds a box in which it can hide. Alas in the darkness another cat appears from the box. It attacks the little black kitten and it sprints away. As the one kitten sprints for its life, the ginger kitten runs to bud its head against the leg of its owner. It gets picked up and looks at a small car rolling by. The black cat however is looking at a big car passing by on the street. As the car passes, it sees a rat on the other side of the street. The cat starts crossing the street in search for its prey. When it reaches the center of the street however, it turns its head to see a car racing towards it. Paralysed it is hit by the car. We see the ginger cat with closed eyes, it is sleeping in front of a fire. Then we see the two cats, each lying on the floor. One is bleeding to death on the street, the other sleeping in front of a fire. This shows the wildly different fate that one choice of letting the cat in has made.
 
-From this storyboard I made a rough edit. With this I could try to figure out the flow of the motion comic and I already looked for some sound effects to find the right feeling for the video.
-
 
 # From story to rough edit
+
+From the storyboard I made a rough edit. With this I could try to figure out the flow of the motion comic and I already looked for some sound effects to find the right feeling for the video. This is the rough edit:
+https://user-images.githubusercontent.com/91072331/212974081-a9308921-6876-4f58-8ca7-5c5f601e6fc9.mp4
+
+## Feedback on the rough edit
+I showed the rough edit to some peers and people I considered to be in my target group. People noted that it was sometimes hard to distinguish  surroundings but the storyline was clear to them. My emotional friend nearly cried at the end, which I took as a good sign since I wanted to move people. The people said that the story and the music together gave the right feeling and contrast I wanted to achieve.
+Some small tips were given such as putting some emphasis on how hungry the black cat is in the alley and being careful not to focus too long on the same frame when the black cat is about to get hit by the car.
+
+Later I also worked out one scene where I wanted to see if the style worked. I chose that scene since someone in feedback said that they didn't really know if it was that clear what was happening and that working it out might give some more clarity. (this is that scene: https://user-images.githubusercontent.com/91072331/212975554-2367fae9-fd5a-427b-8829-2635e87217f8.mp4). I showed this scene to that person and they said that the style fit with the feeling I wanted to achieve.
 
 
 # Sources
