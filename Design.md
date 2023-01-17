@@ -64,6 +64,7 @@ Someone said it gave them the same feeling as watching other kinds of campaign v
 Some small tips were given such as putting some emphasis on how hungry the black cat is in the alley and being careful not to focus too long on the same frame when the black cat is about to get hit by the car.
 
 Later I also worked out one scene where I wanted to see if the style worked. I chose that scene since someone in feedback said that they didn't really know if it was that clear what was happening and that working it out might give some more clarity. (this is that scene: https://user-images.githubusercontent.com/91072331/212975554-2367fae9-fd5a-427b-8829-2635e87217f8.mp4). I showed this scene to that person and they said that the style fit with the feeling I wanted to achieve.
+Someone else gave a suggestion of a different way to reveal the black cat in the scene that I could try.
 
 
 # Sources
