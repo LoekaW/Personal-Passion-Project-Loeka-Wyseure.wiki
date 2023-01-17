@@ -34,8 +34,9 @@ From this, I felt like I understood more how to build up the fur, so I did anoth
 
 But still I wasn’t satisfied. This style would be too much work and was a bit too realistic for my taste. Which meant I tried again. I started by sketching again like the first inspiration image and then I tried to adapt the process I just learned to be a bit more simple, taking a few steps of details out. This resulted in something I was satisfied with to go with as a style.
 
-<img width="364" alt="Screenshot 2023-01-17 at 18 04 44" src="https://user-images.githubusercontent.com/91072331/212964520-1d5bb658-8535-4ac4-b4e9-f6e4e15e461b.png">
+<img width="364" alt="flipke" src="https://user-images.githubusercontent.com/91072331/212964520-1d5bb658-8535-4ac4-b4e9-f6e4e15e461b.png">
 
+I also showed my style process to my peers. They agreed that this last style looked the nicest but some of them argued that my first and third attempt weren't necessarily as bad as I thought. I still decided to continue with the last style cause it had more of that semi realistic style that the motion comic from I am Legend had.
 
 # The path to a story 
 Once I had established which style I wanted to use, it was time to decide what story I wanted to bring. I looked into other campaign videos like those of Greenpeace, how they convey a message. And I looked at other motion comics how they try to tell a story through that medium. I noticed that in the campaign videos they try to capture the attention of the audience by showing something relatable or recognisable (eg. Coca Cola, Lego) or something they want to know the answer to (eg. why is there a tiger in someone’s kitchen). I have also read articles about storytelling tips and cinematography in which I learned about angles and leaving room in your frame when something is moving in a direction or looking in a direction.
