@@ -1,0 +1,57 @@
+# The path to style
+
+Since I wanted to improve my digital paintings skills with this project, I decided to buy an e-book with tips on digital painting. It is from an artist on Youtube called Jazza. I have been following his Youtube channel for several years now and I liked the style of the digital artist he worked with to write this handbook. With the handbook, you could also buy custom brushes they made and paint along to the artworks they explain in the handbook.
+
+I already recently took up the habit to do a small warm-up exercise in which I practise my straight lines and circles. Now I also plan to go through relevant parts of the handbook for my project.
+
+<img width="263" alt="Screenshot 2023-01-17 at 17 58 39" src="https://user-images.githubusercontent.com/91072331/212963035-e7cb63f3-5eb5-435f-b8a5-49c751f761f5.png">
+
+_Book cover by Brooks, J. B., [Jazza], & Lowery, A. L. (2022). Jazza’s Ultimate Digital Painting Handbook (1st ed., Vol. 1) [E-book]._
+
+I spent the previous week not only on reading some chapters of the handbook, but also in trying to figure out how I wanted my style to look like. I wanted a bit more advanced digital painting instead of flat colours and flat shading. But I also didn’t want to go too realistic since it wouldn’t be feasible to make. So I spent a week trying every day to find something that works for me. First I started with a sketch of how I want the shape of a cat to be. I took inspiration from an image I found on Twitter from tobikoroe (left). I sketched a cat based on it to see how I would do it (right).
+
+<img width="575" alt="Screenshot 2023-01-17 at 18 01 52" src="https://user-images.githubusercontent.com/91072331/212963802-9a6cf691-da4a-4451-b08d-360fb3a8650b.png">
+
+_Roe🎗 on. (2022, August 13). Twitter. https://twitter.com/tobikoroe/status/1558527660317450240_
+
+
+Then I tried to start painting, I tried many times, because I was often not happy with how it looked. It looked childish or wrong to me or it didn’t look appealing. These are some of these iterations, all based on my cat.
+
+<img width="661" alt="Screenshot 2023-01-17 at 18 02 46" src="https://user-images.githubusercontent.com/91072331/212963997-9670bb24-4e3f-4868-b021-d12ebdcf308e.png">
+
+
+Then I came upon a video on twitter from Devin Elle Kurtz in which she showed off her new free fur brushes. I followed the video along with her brushes in hopes to better understand how to layer all these elements to get good looking fur. Until now I had never painted fur before and I had some difficulty understanding just how to do it. On the left is the original image and on the right is my attempt.
+
+<img width="663" alt="Screenshot 2023-01-17 at 18 03 32" src="https://user-images.githubusercontent.com/91072331/212964196-bad88890-d966-438f-9e5f-2a0ffa952bd9.png">
+
+
+_Image on the left from Devin Elle Kurtz on. (2023, January 2). Twitter. https://twitter.com/DevinElleKurtz/status/1609997348868096000?s=20_
+
+From this, I felt like I understood more how to build up the fur, so I did another attempt drawing my cat again using the process I had just learned. This was the result:
+
+<img width="423" alt="Screenshot 2023-01-17 at 18 04 19" src="https://user-images.githubusercontent.com/91072331/212964402-c3dd43da-7879-4dac-b83c-c11e35702750.png">
+
+
+But still I wasn’t satisfied. This style would be too much work and was a bit too realistic for my taste. Which meant I tried again. I started by sketching again like the first inspiration image and then I tried to adapt the process I just learned to be a bit more simple, taking a few steps of details out. This resulted in something I was satisfied with to go with as a style.
+
+<img width="364" alt="Screenshot 2023-01-17 at 18 04 44" src="https://user-images.githubusercontent.com/91072331/212964520-1d5bb658-8535-4ac4-b4e9-f6e4e15e461b.png">
+
+
+# The path to a story 
+Once I had established which style I wanted to use, it was time to decide what story I wanted to bring. I looked into other campaign videos like those of Greenpeace, how they convey a message. And I looked at other motion comics how they try to tell a story through that medium. I noticed that in the campaign videos they try to capture the attention of the audience by showing something relatable or recognisable (eg. Coca Cola, Lego) or something they want to know the answer to (eg. why is there a tiger in someone’s kitchen). I have also read articles about storytelling tips and cinematography in which I learned about angles and leaving room in your frame when something is moving in a direction or looking in a direction.
+
+Now I wanted to convince people by showing them the life of a cat that was granted shelter in a nice home and a cat that is rejected and has to live on the streets. I gave it the title ‘The key to happiness’. It is the first thing you see and I hope to arise the question in people, “what is the key to happiness?”. That way they might keep watching to discover the answer. I hope to imply that that happiness can be found by making a creature like a cat happy by giving it home.
+
+So with the basis of my idea that I wanted to show the difference between two cats, I started writing what I wanted in my story and from that I made a storyboard. This is the storyboard:
+
+<img width="651" alt="Screenshot 2023-01-17 at 18 06 40" src="https://user-images.githubusercontent.com/91072331/212964957-03d67ea3-71d4-46b9-bbff-7ec1f1fa88d3.png">
+
+<img width="651" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/212965058-12c1f62b-d0d6-41f9-9b21-08590657ec96.png">
+
+
+The story goes as follows: two kittens lose their mother in a storm and get separated. The ginger kitten and the black kitten each find their way to a different door. The ginger kitten gets accepted into the home of a person, the black kitten gets rejected and is left on the street. The ginger kitten gets fed proper food while the black kitten has to hunt poisoned food on the streets. While the black kitten pounces for a rat, the ginger kitten pounces for a ball of yarn and gets loved and petted. The ginger kitten looks out the window and sees the black kitten looking for shelter. It finds a box in which it can hide. Alas in the darkness another cat appears from the box. It attacks the little black kitten and it sprints away. As the one kitten sprints for its life, the ginger kitten runs to bud its head against the leg of its owner. It gets picked up and looks at a small car rolling by. The black cat however is looking at a big car passing by on the street. As the car passes, it sees a rat on the other side of the street. The cat starts crossing the street in search for its prey. When it reaches the center of the street however, it turns its head to see a car racing towards it. Paralysed it is hit by the car. We see the ginger cat with closed eyes, it is sleeping in front of a fire. Then we see the two cats, each lying on the floor. One is bleeding to death on the street, the other sleeping in front of a fire. This shows the wildly different fate that one choice of letting the cat in has made.
+
+From this storyboard I made a rough edit. With this I could try to figure out the flow of the motion comic and I already looked for some sound effects to find the right feeling for the video.
+
+
+# From story to rough edit
