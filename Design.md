@@ -55,3 +55,16 @@ From this storyboard I made a rough edit. With this I could try to figure out th
 
 
 # From story to rough edit
+
+
+# Sources
+Sources about storytelling and cinematography:
+
+* Cinematography | 3D Animation. (n.d.). https://u.osu.edu/animation/cinematography/
+* Camera Angles & Actions – 2D Animation & Concept Art. (n.d.). https://www.ftanimation.com/resources/camera-angles-actions/
+* Virtual, V. (2018, March 23). How to Engage Your Audience Through Storytelling. VaVa Virtual Assistants. https://vavavirtual.com/2015/10/28/how-to-keep-your-audiences-attention-through-storytelling/
+* Brown, H. (2019, October 29). Storytelling: The Bridge To Your Audience. Next Day Animations. https://nextdayanimations.com/storytelling-the-bridge-to-your-audience/
+* Uk, G. (2020, October 22). There’s a monster in my kitchen [Video]. YouTube. https://www.youtube.com/watch?v=8rIjVDo_u8c&feature=youtu.be
+* Aardman Animations. (2020, February 13). Turtle Journey | Greenpeace [Video]. YouTube. https://www.youtube.com/watch?v=1iJbo3fhJFk
+* Greenpeace International. (2021, April 7). Story of a plastic bottle – Greenpeace [Video]. YouTube. https://www.youtube.com/watch?v=CLeccbkBZzs&feature=youtu.be
+* Greenpeace International. (2014, July 8). LEGO: Everything is NOT awesome. [Video]. YouTube. https://www.youtube.com/watch?v=qhbliUq0_r4&feature=youtu.be
