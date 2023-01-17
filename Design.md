@@ -60,11 +60,11 @@ https://user-images.githubusercontent.com/91072331/212974081-a9308921-6876-4f58-
 
 ## Feedback on the rough edit
 I showed the rough edit to some peers and people I considered to be in my target group. People noted that it was sometimes hard to distinguish  surroundings but the storyline was clear to them. My emotional friend nearly cried at the end, which I took as a good sign since I wanted to move people. The people said that the story and the music together gave the right feeling and contrast I wanted to achieve.
-Someone said it gave them the same feeling as watching other kinds of campaign videos that try to convince you to donate or do something.
+Someone said it gave them the same feeling as watching other kinds of campaign videos that try to convince you to donate or do something. Someone from my target group said that the video definitely moved her and would convince her to adopt a cat from the shelter (all the cats in the shelter even).
 Some small tips were given such as putting some emphasis on how hungry the black cat is in the alley and being careful not to focus too long on the same frame when the black cat is about to get hit by the car.
 
-Later I also worked out one scene where I wanted to see if the style worked. I chose that scene since someone in feedback said that they didn't really know if it was that clear what was happening and that working it out might give some more clarity. (this is that scene: https://user-images.githubusercontent.com/91072331/212975554-2367fae9-fd5a-427b-8829-2635e87217f8.mp4). I showed this scene to that person and they said that the style fit with the feeling I wanted to achieve.
-Someone else gave a suggestion of a different way to reveal the black cat in the scene that I could try.
+Later I also worked out one scene where I wanted to see if the style worked. I chose that scene since someone in feedback said that they didn't really know if it was that clear what was happening and that working it out might give some more clarity. (this is that scene: https://user-images.githubusercontent.com/91072331/212975554-2367fae9-fd5a-427b-8829-2635e87217f8.mp4). I showed this scene to that person and they said that the style fit with the feeling I wanted to achieve. Someone from my target group said that the style was approachable and could reach grown ups who could adopt a cat and children who could convince their parents to adopt a cat.
+Someone else gave a suggestion of a different way to reveal the black cat in the scene that I could try. 
 
 
 # Sources
