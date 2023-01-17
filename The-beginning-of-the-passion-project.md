@@ -1,4 +1,4 @@
-# Concept
+# The beginning of the passion project
 
 All my life I have loved storytelling. I surround myself with it every single day, in all shapes and sizes. So for this project I knew pretty quickly that storytelling would be my focus. To not only write words on paper, not only draw one frame of a story, but to make something more. Together with storytelling, I love digital art and wanted that as another focus of my passion project. Combining storytelling and digital art, it seemed logical that animation would be part of the project. I am pretty new at digital art and animation, but I find it very interesting and fascinating. For the short time I have been painting digitally, I have absolutely loved all the possibilities you have when you work in a digital environment.
 
