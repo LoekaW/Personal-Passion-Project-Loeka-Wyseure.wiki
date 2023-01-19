@@ -64,7 +64,15 @@ Someone said it gave them the same feeling as watching other kinds of campaign v
 Some small tips were given such as putting some emphasis on how hungry the black cat is in the alley and being careful not to focus too long on the same frame when the black cat is about to get hit by the car.
 
 Later I also worked out one scene where I wanted to see if the style worked. I chose that scene since someone in feedback said that they didn't really know if it was that clear what was happening and that working it out might give some more clarity. (this is that scene: https://user-images.githubusercontent.com/91072331/212975554-2367fae9-fd5a-427b-8829-2635e87217f8.mp4). I showed this scene to that person and they said that the style fit with the feeling I wanted to achieve. Someone from my target group said that the style was approachable and could reach grown ups who could adopt a cat and children who could convince their parents to adopt a cat.
-Someone else gave a suggestion of a different way to reveal the black cat in the scene that I could try. 
+Someone else gave a suggestion of a different way to reveal the black cat in the scene that I could try. And once I showed these side by side to people they preferred the new way of reveal (this way: https://user-images.githubusercontent.com/91072331/213575679-a234935c-2784-4a13-9e56-cf3ea835dc13.mov).
+
+
+# Digital painting
+Now that I knew that people liked the style and found it approachable and that the story worked well, I could get started on drawing all the frames of the story. I divided my storyboard up into chunks that I wanted to get ready every few days. I soon realised when I started on my first frame, I had to move the planning around a bit since the first frame is a really big one that scrolls down and it took quite a while to finish that one. I had also recently found a free brush pack full of useful brushes for drawing plants and foliage. These helped me a lot on the first frame since there were a lot of plants in it. This is the finished first frame:
+
+<img width="651" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/213577076-d2251451-3e16-425b-8dc4-d1061d4dddc8.jpg">
+
+
 
 
 # Sources
