@@ -68,12 +68,18 @@ Someone else gave a suggestion of a different way to reveal the black cat in the
 
 
 # Digital painting
+## First scene
 Now that I knew that people liked the style and found it approachable and that the story worked well, I could get started on drawing all the frames of the story. I divided my storyboard up into chunks that I wanted to get ready every few days. I soon realised when I started on my first frame, I had to move the planning around a bit since the first frame is a really big one that scrolls down and it took quite a while to finish that one. I had also recently found a free brush pack full of useful brushes for drawing plants and foliage. These helped me a lot on the first frame since there were a lot of plants in it. This is the finished first frame:
 
 <img width="651" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/213577076-d2251451-3e16-425b-8dc4-d1061d4dddc8.jpg">
 
+
 And several days later when I had all the frames for my first scene, I put them all together in after effects. I looked for some extra sound effects as well to go with the animations. This is that first scene: 
 https://user-images.githubusercontent.com/91072331/213594207-815c096c-46a4-4cbf-808a-2a42ce3e7fd1.mp4
+
+### Feedback to scene 1
+People felt like it wasn't really clear yet that the kittens were worried or why they left the nest. Someone suggested adding a little confused meow, another option was a sound outside the nest which the kittens go to investigate. I tried these both in After Effects, but I couldn't do both since it would be too much in such a short span of the video. I decided upon using the confused meow for the kittens since the origin was more clear.
+I also changed the color of the question marks slightly to not be pure white, based on feedback I got.
 
 
 
