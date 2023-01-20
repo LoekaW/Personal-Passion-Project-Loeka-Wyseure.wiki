@@ -72,6 +72,10 @@ Now that I knew that people liked the style and found it approachable and that t
 
 <img width="651" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/213577076-d2251451-3e16-425b-8dc4-d1061d4dddc8.jpg">
 
+And several days later when I had all the frames for my first scene, I put them all together in after effects. I looked for some extra sound effects as well to go with the animations. This is that first scene: 
+https://user-images.githubusercontent.com/91072331/213594207-815c096c-46a4-4cbf-808a-2a42ce3e7fd1.mp4
+
+
 
 
 
