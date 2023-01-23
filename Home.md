@@ -24,4 +24,15 @@ _Warner Bros. Entertainment. (2012, November 19). I Am Legend | Animated Comics 
 
 So I would make my story to spark the idea to adopt a cat in the shape of a motion comic. I had the medium, then I still needed a story. Since I needed to draw out emotion, I thought I could do this by showing the contrast between the life of a street cat and a house cat. I hope to convince people this way that the streets aren’t a good place for a cat to be and that they will be happier in a home.
 
-## Sources I watched to learn about motion comics and storytelling
+## Sources I looked at to understand why it is dangerous for stray cats outdoors
+* Staff, B. H. V. (2020, April 24). Feral Cats and Domestic Cat Differences. Beverly Hills Veterinary Associates, Beverly Hills, MI. https://www.beverlyhillsvets.com/blog/feral-cats/
+* Pros and cons: Indoor vs. outdoor cats | Banfield Pet Hospital®. (n.d.). Banfield Pet Hospital. https://www.banfield.com/Wellness-at-banfield/kitten-hub/indoor-vs-outdoor-cats
+* Top 10 Reasons to Adopt from an Animal Shelter | Helping Hands Humane Society. (n.d.). https://www.hhhstopeka.org/adopt/top-10-reasons-to-adopt-from-an-animal-shelter/
+
+## Sources I watched to learn about motion comics and how they tell a story
+* Warner Bros. Entertainment. (2012b, November 19). I Am Legend | Animated Comics 2: Isolation | Warner Bros. Entertainment [Video]. YouTube. https://www.youtube.com/watch?v=05o3zXiAEDw
+* JOHNNYFLASH. (2014, March 31). Uncharted: Eye Of Indra (Motion Comic) {1080p HD} [Video]. YouTube. https://www.youtube.com/watch?v=doJ22VCEdxE
+* Patronic27 Productions. (2020, December 25). The Batman Adventures: White Christmas | Motion Comic [Video]. YouTube. https://www.youtube.com/watch?v=JlRWQnDVswQ
+* Patronic27 Productions. (2018, May 24). Batman: Mad Love | Motion Comic (w/ Kevin Conroy & Mark Hamill) [Video]. YouTube. https://www.youtube.com/watch?v=3IGL8KL14XM
+* mashed. (2015, September 17). The Witcher 3: Steam Reviews | Mashed [Video]. YouTube. https://www.youtube.com/watch?v=TGLFM_FVBHA
+
