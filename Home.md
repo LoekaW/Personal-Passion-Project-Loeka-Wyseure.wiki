@@ -24,3 +24,4 @@ _Warner Bros. Entertainment. (2012, November 19). I Am Legend | Animated Comics 
 
 So I would make my story to spark the idea to adopt a cat in the shape of a motion comic. I had the medium, then I still needed a story. Since I needed to draw out emotion, I thought I could do this by showing the contrast between the life of a street cat and a house cat. I hope to convince people this way that the streets aren’t a good place for a cat to be and that they will be happier in a home.
 
+## Sources I watched to learn about motion comics and storytelling
