@@ -77,11 +77,29 @@ Now that I knew that people liked the style and found it approachable and that t
 And several days later when I had all the frames for my first scene, I put them all together in after effects. I looked for some extra sound effects as well to go with the animations. This is that first scene: 
 https://user-images.githubusercontent.com/91072331/213594207-815c096c-46a4-4cbf-808a-2a42ce3e7fd1.mp4
 
+### Cat process
+By now I had figured out a process to drawing my cats, since it was the thing I had to draw the most. First I start with a base color. Then I mask some ares with white where the white fur will be. Then I draw the nose and eyes. Then I use a special fur brush and go around the edges of the base color and the same with the white spots. Then I layer about 3 layers of darker and lighter fur to indicate where darker and lighter fur is. With the ginger cat i also do some extra details with a darker and lighter orange since orange cat often have these lines in their fur. Then I do some light grey as shading for the white areas. I go over some of these ares again with the white to cancel out excess grey. Then I switch to a different brush with small strands of fur and put some extra white along the edges of the white patches. I do the same with the darkest shade to give some extra shading. Then I just color in the eyes and draw whiskers with the special whisker brush. To finish of I give a bit more deeper shade to some areas of the cat with a soft brush. I use a combination of brushes from the free brush pack I found from Devin Elle Kurtz and brushes from the pack I bought with the digital painting handbook from Jazza. Here are some process pictures:
+
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150001-7c4ca648-ef40-498b-a1ff-21dcfa14d77a.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150071-4429be9f-041e-4cd1-b0e5-52cba8662f82.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150162-83a929ec-5f84-470a-bb82-648e536f4a97.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150277-3042c4b7-ce44-4d8f-962d-e0cbf1608e82.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150349-c973fcd1-f797-4f5e-909b-c62882113f42.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150424-75213c68-3278-4a93-a78f-8e7d64749238.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150479-0d62f1d1-37a7-4031-89fb-26299431e529.png">
+<img width="370" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/214150571-0a1114c4-69cb-4c29-a770-a4245d78e265.png">
+
+
 ### Feedback to scene 1
 People felt like it wasn't really clear yet that the kittens were worried or why they left the nest. Someone suggested adding a little confused meow, another option was a sound outside the nest which the kittens go to investigate. I tried these both in After Effects, but I couldn't do both since it would be too much in such a short span of the video. I decided upon using the confused meow for the kittens since the origin was more clear.
 I also changed the color of the question marks slightly to not be pure white, based on feedback I got.
 
 
+## Second scene
+I was getting a bit more into the flow of the painting and I was getting better at drawing cats. I already noticed I was painting the cats a bit different than the styleframes I did in the first week. So I tried to be careful not to deviate too much since I didn't have the time to redo all those frames. I just kept to my storyboard and painted all the assets. I did have a crash with Wacom center and a crash during saving with Photoshop where I lost about half an hour of progress, so it definitely wasn't an easy road to finish the second scene.
+Then when I finally had all my assets I animated things in after effects, trying to follow the rough edit timing as much as possible. This is the eventual scene: 
+
+https://user-images.githubusercontent.com/91072331/214154886-6765ead5-06a8-4a5c-af92-474a90443b6a.mp4
 
 
 
