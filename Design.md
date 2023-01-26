@@ -101,6 +101,19 @@ Then when I finally had all my assets I animated things in after effects, trying
 
 https://user-images.githubusercontent.com/91072331/214154886-6765ead5-06a8-4a5c-af92-474a90443b6a.mp4
 
+### Feedback to the second scene
+I showed the second scene to a peer from devine and 2 people from my target group. My peer noted that the white borders around the parts in the first frame were too white in comparison to their dark content. So I made the borders a bit darker and a bit moer blue so it wouldn't stand out as much. The peer also said that the highlight in the eyes  of the cat in the first part of the first frame was a bit too much so the eye seemed a bit washed out. So I made the highlight smaller with stronger edges. 
+
+
+## Third scene
+The third scene went a bit quicker to paint since I had less frames in it. But the animating took a bit longer since it had a lot of movement in it.
+
+### Feedback to the third scene
+A person from my target group said that the ending was a bit confusing since in the window you see the black cat walking in an alley next to a bin and then it switches to an alley with a box and a bin. She suggested it would be better if you already saw the box next to the bin in the window. I asked other people and they agreed that this would be more clear. So I changed it and moved the bin more to the left and put the box next to it.
+
+
+## Fourth scene
+For this scene I looked up a lot of reference pictures of the anatomy of cats. For other scenes I had also looked up references sometimes. But now I had a few dynamic poses and a new character. I always went for reference pictures of real life and not of drawings, since I didn't want my paintings to be influenced by the stylised pictures.
 
 
 # Sources
