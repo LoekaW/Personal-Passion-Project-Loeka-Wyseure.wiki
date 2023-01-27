@@ -70,8 +70,13 @@ Someone else gave a suggestion of a different way to reveal the black cat in the
 
 
 # Digital painting
+Now that I knew that people liked the style and found it approachable and that the story worked well, I could get started on drawing all the frames of the story. I divided my storyboard up into 6 scenes that I wanted to get ready every few days. Scene two is a bit bigger since I had already started on some of the frames in that scene to try out my painting style and motion style I wanted to use.
+
+<img width="370" alt="Screenshot 2023-01-27 at 01 13 17" src="https://user-images.githubusercontent.com/91072331/214978654-e7f417fc-1b05-4ad2-8cdf-694094c1a2b6.png">
+
+
 ## First scene
-Now that I knew that people liked the style and found it approachable and that the story worked well, I could get started on drawing all the frames of the story. I divided my storyboard up into chunks that I wanted to get ready every few days. I soon realised when I started on my first frame, I had to move the planning around a bit since the first frame is a really big one that scrolls down and it took quite a while to finish that one. I had also recently found a free brush pack full of useful brushes for drawing plants and foliage. These helped me a lot on the first frame since there were a lot of plants in it. This is the finished first frame:
+I soon realised when I started on my first frame, I had to move the planning around a bit since the first frame is a really big one that scrolls down and it took quite a while to finish that one. I had also recently found a free brush pack full of useful brushes for drawing plants and foliage. These helped me a lot on the first frame since there were a lot of plants in it. This is the finished first frame:
 
 <img width="651" alt="Screenshot 2023-01-17 at 18 07 06" src="https://user-images.githubusercontent.com/91072331/213577076-d2251451-3e16-425b-8dc4-d1061d4dddc8.jpg">
 
