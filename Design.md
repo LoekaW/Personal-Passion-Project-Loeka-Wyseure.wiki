@@ -116,12 +116,18 @@ I showed the second scene to a peer from devine and 2 people from my target grou
 The third scene went a bit quicker to paint since I had less frames in it. But the animating took a bit longer since it had a lot of movement in it.
 
 ### Feedback to the third scene
-A person from my target group said that the ending was a bit confusing since in the window you see the black cat walking in an alley next to a bin and then it switches to an alley with a box and a bin. She suggested it would be better if you already saw the box next to the bin in the window. I asked other people and they agreed that this would be more clear. So I changed it and moved the bin more to the left and put the box next to it.
+A person from my target group said that the ending was a bit confusing since in the window you see the black cat walking in an alley next to a bin and then it switches to an alley with a box and a bin. She suggested it would be better if you already saw the box next to the bin in the window. I asked other people and they agreed that this would be more clear. So I changed it and moved the bin more to the left and put the box next to it. 
+Another person said that the window could be mistaken for a picture frame and that details like a window sill could avoid this misconception. So I added a window sill and a separation in the middel of the window.
+<img width="881" alt="Screenshot 2023-02-01 at 00 08 54" src="https://user-images.githubusercontent.com/91072331/215904469-657c170b-acbe-4353-92ea-f41872e3eba3.png">
+
 
 
 ## Fourth scene
 For this scene I looked up a lot of reference pictures of the anatomy of cats. For other scenes I had also looked up references sometimes. But now I had a few dynamic poses and a new character. I always went for reference pictures of real life and not of drawings, since I didn't want my paintings to be influenced by the stylised pictures.
 
+
+## Fifth and sixth scene
+These scenes went quite similar to the previous one. I just painted each frame and used reference pictures of cats and items to help me. And then I assembled these into After Effects. These were my last two scenes.
 
 # Sources
 Sources about storytelling and cinematography:
