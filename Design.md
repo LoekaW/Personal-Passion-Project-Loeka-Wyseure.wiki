@@ -131,7 +131,8 @@ These scenes went quite similar to the previous one. I just painted each frame a
 https://user-images.githubusercontent.com/91072331/216108130-495d3c3c-620b-4840-a762-8dbfdfe55498.mp4
 
 ### Feedback on full video
-Multiple people said that the font at the end wasn't the most easy to read. Combined with the cats on the background it wasn't very easy. Someone suggested I could let the background fade as well to make the text easier to read. I then also changed the font from Greca to Vollkorn. First I used Greca because I use that font as well in the first frame for the title. But readability is more important. Someone also asked why, when the bowl of food appears, it is on a black background. I did this to create a smoother transition. This bowl of food slides in right after the door is closed on the black cat. So instead of immediately switching to a new frame, we first see the bowl sliding in and then we switch to the room.
+Multiple people said that the font at the end wasn't the most easy to read. Combined with the cats on the background it wasn't very easy. Someone suggested I could let the background fade as well to make the text easier to read. I then also changed the font from Greca to Vollkorn. First I used Greca because I use that font as well in the first frame for the title. But readability is more important. So after these changes I showed it to people again and they found it far better to read.
+Someone also asked why, when the bowl of food appears, it is on a black background. I did this to create a smoother transition. This bowl of food slides in right after the door is closed on the black cat. So instead of immediately switching to a new frame, we first see the bowl sliding in and then we switch to the room.
 
 
 # Sources
@@ -145,3 +146,10 @@ Sources about storytelling and cinematography:
 * Aardman Animations. (2020, February 13). Turtle Journey | Greenpeace [Video]. YouTube. https://www.youtube.com/watch?v=1iJbo3fhJFk
 * Greenpeace International. (2021, April 7). Story of a plastic bottle – Greenpeace [Video]. YouTube. https://www.youtube.com/watch?v=CLeccbkBZzs&feature=youtu.be
 * Greenpeace International. (2014, July 8). LEGO: Everything is NOT awesome. [Video]. YouTube. https://www.youtube.com/watch?v=qhbliUq0_r4&feature=youtu.be
+
+
+# Conclusion
+I have spent many hours on digital painting. I can say I have definitely improved in drawing cats. And I learned about trying to be consistent in a character design I have to draw over and over again. It was something I hadn't really done before on this scale. I might not be happy with every frame I have painted, but I hadn't expected to grow that fast that I would be able to paint everything well, so I knew this beforehand. I have given quite a bit of feedback and pep-talks to others, so that might be something I have grown in outside of the design skills. I am also very grateful to the people who were always willing to give me feedback and give me insights I otherwise might not have come to.
+I hoped to move people with my little story and if I can believe my feedback group, I managed to do that. I shall end my blog with a picture of my big inspiration for this whole project, Ginny.
+
+<img width="400" alt="Screenshot 2023-02-01 at 00 08 54" src="https://user-images.githubusercontent.com/91072331/216118339-05d546d4-84bf-4704-9155-f54b9da0474b.jpg">
