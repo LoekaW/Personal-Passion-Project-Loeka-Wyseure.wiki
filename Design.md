@@ -134,6 +134,10 @@ https://user-images.githubusercontent.com/91072331/216108130-495d3c3c-620b-4840-
 Multiple people said that the font at the end wasn't the most easy to read. Combined with the cats on the background it wasn't very easy. Someone suggested I could let the background fade as well to make the text easier to read. I then also changed the font from Greca to Vollkorn. First I used Greca because I use that font as well in the first frame for the title. But readability is more important. So after these changes I showed it to people again and they found it far better to read.
 Someone also asked why, when the bowl of food appears, it is on a black background. I did this to create a smoother transition. This bowl of food slides in right after the door is closed on the black cat. So instead of immediately switching to a new frame, we first see the bowl sliding in and then we switch to the room.
 
+# Final video
+
+https://user-images.githubusercontent.com/91072331/216125111-27e63d42-15a6-44b0-9adf-9c29f4d2d668.mp4
+
 
 # Sources
 Sources about storytelling and cinematography:
