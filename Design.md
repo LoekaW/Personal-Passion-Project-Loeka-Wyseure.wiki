@@ -127,7 +127,12 @@ For this scene I looked up a lot of reference pictures of the anatomy of cats. F
 
 
 ## Fifth and sixth scene
-These scenes went quite similar to the previous one. I just painted each frame and used reference pictures of cats and items to help me. And then I assembled these into After Effects. These were my last two scenes.
+These scenes went quite similar to the previous one. I just painted each frame and used reference pictures of cats and items to help me. And then I assembled these into After Effects. These were my last two scenes. This is the full video:
+https://user-images.githubusercontent.com/91072331/216108130-495d3c3c-620b-4840-a762-8dbfdfe55498.mp4
+
+### Feedback on full video
+Multiple people said that the font at the end wasn't the most easy to read. Combined with the cats on the background it wasn't very easy. Someone suggested I could let the background fade as well to make the text easier to read. I then also changed the font from Greca to Vollkorn. First I used Greca because I use that font as well in the first frame for the title. But readability is more important. Someone also asked why, when the bowl of food appears, it is on a black background. I did this to create a smoother transition. This bowl of food slides in right after the door is closed on the black cat. So instead of immediately switching to a new frame, we first see the bowl sliding in and then we switch to the room.
+
 
 # Sources
 Sources about storytelling and cinematography:
